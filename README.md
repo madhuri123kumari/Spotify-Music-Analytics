@@ -64,4 +64,4 @@ viii)Interactive Report Development
 xi)UI/UX Design in Power BI
 x)Analytical Thinking
 
-"C:/Users/H246o/OneDrive/Desktop/Pictures/Screenshots/Screenshot 2026-06-30 220925.png"
+C:/Users/H246o/OneDrive/Desktop/Pictures/Screenshots/Screenshot 2026-06-30 220925.png

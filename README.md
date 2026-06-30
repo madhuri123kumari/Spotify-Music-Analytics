@@ -53,14 +53,14 @@ Data Modeling
 Excel / CSV Dataset
 
 📌 Skills Demonstrated
-Business Intelligence
-Data Visualization
-Dashboard Design
-Data Cleaning
-Data Modeling
-DAX Calculations
-Power Query Transformation
-Interactive Report Development
-UI/UX Design in Power BI
-Analytical Thinking
+i)Business Intelligence
+ii)Data Visualization
+iii)Dashboard Design
+iv)Data Cleaning
+v)Data Modeling
+vi)DAX Calculations
+vii)Power Query Transformation
+viii)Interactive Report Development
+xi)UI/UX Design in Power BI
+x)Analytical Thinking
 
